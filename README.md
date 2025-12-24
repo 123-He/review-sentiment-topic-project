@@ -103,4 +103,3 @@ OR
 ---
 
 ## License
-MIT (feel free to use for internship applications).
