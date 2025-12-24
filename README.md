@@ -94,7 +94,7 @@ OR
 ## Project structure
 
 - `src/` core code (cleaning, modeling, evaluation, explain, topic)
-- `data/raw/` your original CSV
+- `data/raw/` original CSV
 - `data/processed/` cleaned + labeled CSV
 - `models/` saved model (`joblib`)
 - `reports/` metrics, plots, explanations, samples, topic report
